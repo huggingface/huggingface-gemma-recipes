@@ -142,6 +142,7 @@ model_generation(model, messages)
 #### Notebooks
 
 * [Multimodal inference using Gemma 3n via pipeline](/notebooks/gemma3n_inference_via_pipeline.ipynb) <a href="https://colab.research.google.com/github/huggingface/huggingface-gemma-recipes/blob/main/notebooks/gemma3n_inference_via_pipeline.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+* [Extract a class timetable to JSON and CSV with Gemma 3n and MLX-VLM (Apple silicon)](/notebooks/gemma3n_timetable_mlx.ipynb)
 
 ## Function Calling
 
