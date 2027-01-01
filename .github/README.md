@@ -142,6 +142,7 @@ model_generation(model, messages)
 #### Notebooks
 
 * [Multimodal inference using Gemma 3n via pipeline](/notebooks/gemma3n_inference_via_pipeline.ipynb) <a href="https://colab.research.google.com/github/huggingface/huggingface-gemma-recipes/blob/main/notebooks/gemma3n_inference_via_pipeline.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+* [Multilingual Business Inquiry Assistant with Gemma 3n (English, Urdu & Roman Urdu)](/notebooks/Gemma3n_Multilingual_Business_Inquiry_Assistant.ipynb) <a href="https://colab.research.google.com/github/huggingface/huggingface-gemma-recipes/blob/main/notebooks/Gemma3n_Multilingual_Business_Inquiry_Assistant.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
 ## Function Calling
 
